@@ -38,7 +38,7 @@
     }
   ],
   "settings": {
-    "workbench.colorTheme": "Default Dark Modern",
+    "workbench.colorTheme": "Default Light Modern",
     "files.autoSave": "afterDelay",
     "git.enabled": true,
     "git.autoRepositoryDetection": "openEditors",

@@ -10,6 +10,6 @@ These are locked user calls. Do not treat reserved space, missing fill, or a one
 - Integrity photo: `image-slide-right` / `slide-in-right` only. Healer fallback is right, not bottom. `__psArm` drops peer entrance classes.
 - Services area CTAs: `.area-ctas` `z-index: 3` (above the photo in `#ps-m-phone`).
 - Area photo: `aspect-ratio: 1 / 1; min-height: 420px; max-height: none`. Catalog/integrity photos: `8 / 5`, no `max-height: 220px` on area/banner.
-- Contact cards: `animName: slide-in-right`. Contact side photo load off.
+- Contact cards: `animName: slide-in-right`. Contact side photo: `slide-in-bottom` (load on; only a user Loading-off turns it off).
 - Footer: reveal on `html.ps-ent-ready` as well as fonts-ready. Social row `padding-block: 1rem` between catalog dividers.
 - Header phone pill: `min-height: var(--btn-h-sm, 36px)`.
