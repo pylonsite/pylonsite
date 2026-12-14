@@ -1,9 +1,10 @@
 ---
 description: HVAC visual calls that must not be "fixed" away; duplicate CSS + live copies
-alwaysApply: true
+globs: "**/catalog/**,**/runtime/**,**/Runtime/copied/**"
+alwaysApply: false
 ---
 
-These are locked user calls. Do not treat reserved space, missing fill, or a one-line status as a bug. Edit **site-server** and copy the same files into `site-keeping-busy-hvac-live/Runtime/copied/`. Page `#id` CSS beats `body` element CSS — change both.
+These are locked user calls. Do not treat reserved space, missing fill, or a one-line status as a bug. Edit **site-server** (`runtime/`, `catalog/`) and copy the same files into `site-keeping-busy-hvac-live/Runtime/copied/` (same relative paths: `server/`, `compiler/`, `catalog/`), or rebuild the kit. Page `#id` CSS beats `body` element CSS — change both.
 
 - ZIP `.zip-check`: `min-height: 9.25rem`. `.zip-check-msg`: one-line `min-height: 1.45em`; `[hidden]{display:block;visibility:hidden}`. Never `min-height: 0` or `display: none`.
 - Photo hosts (`.photo-fill`, clip, `.area-photo`, `.card-media`, `.card-media-frame`, `.tip-media`, any `img` with slide/bounce load): `background: none !important`. No `--border`/cream plate during slide-in. Do not use `isolation: isolate` on `.photo-fill-clip` (it composites an opaque box). Overflow hidden is enough to clip motion. Maps may keep `--border`.
