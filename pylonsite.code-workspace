@@ -35,6 +35,9 @@
     {
       "name": "site-server",
       "path": "site-server"
+    },
+    {
+      "path": "site-new-site-1-live"
     }
   ],
   "settings": {
