@@ -20,6 +20,10 @@ short on purpose; follow links only when the task needs them.
 Common entry points: new client site → `site-server/docs/new-site-playbook.md`;
 "change X" → decide this site vs catalog vs engine with `site-server/docs/making-changes.md`.
 
+**Change requests:** first reply is only the extracted contract (`Kit / surface`, `Must happen`,
+`Must not happen`, `Proof`) from the user's words. Do not implement until they say **proceed**.
+If a line is missing, ask. Rule: `.cursor/rules/change-contract.mdc`.
+
 ## Workspace commands
 
 ```bash

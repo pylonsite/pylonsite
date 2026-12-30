@@ -1,0 +1,28 @@
+---
+description: Extract Kit/Must/Must-not/Proof from every change request; wait for proceed
+alwaysApply: true
+---
+
+# Change contract (do not skip)
+
+On any change request (bug, feature, kit edit, engine, docs), **do not implement yet**.
+Extract this from the user's messages yourself. They will not type the headings.
+
+```
+Kit / surface:
+Must happen:
+Must not happen:
+Proof:
+```
+
+- **Kit / surface:** which repo (`site-server` vs `site-<id>-live`), which server (7700 vs 7777), which control or page.
+- **Must happen:** observable after Save (and Rebuild if Wix/packs). Include that `{TOKENS}` stay tokens when a site-wide value changes.
+- **Must not happen:** the failure mode (baked literals, silent no-op, cleared token, wrong network).
+- **Proof:** log, composition snippet, click path, or a test that fails if Save undoes the binding.
+
+Paste that block as the **whole first reply** (plus follow-up questions only if a line is missing).
+
+**Wait.** Do not write code, edit files, or run a fix until the user says **proceed**.
+If any line is incomplete, ask — do not guess a client-facing behavior.
+
+Exceptions: the user already said proceed in the same message; they only asked a question; they asked for a commit/PR of work already agreed.
